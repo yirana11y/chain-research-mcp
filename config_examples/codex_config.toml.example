@@ -1,0 +1,15 @@
+# Append the section below to your existing %USERPROFILE%\.codex\config.toml.
+# Replace C:\chain-research with your actual extracted folder.
+# Existing MCP servers are unaffected if you append this as a new table.
+[mcp_servers.chain_research]
+command = "py"
+args = ["-3", "C:\\chain-research\\mcp_server.py"]
+startup_timeout_sec = 20
+tool_timeout_sec = 30
+
+[mcp_servers.chain_research.env]
+CHAIN_RESEARCH_ROOT = "C:\\chain-research\\examples"
+CHAIN_RPC_BSC = "https://bsc-dataseed.bnbchain.org"
+CHAIN_RPC_BASE = "https://mainnet.base.org"
+# For other chains, fill CHAIN_RPC_ETHEREUM, CHAIN_RPC_ARBITRUM,
+# CHAIN_RPC_OPTIMISM, CHAIN_RPC_POLYGON with your trusted RPC provider.
